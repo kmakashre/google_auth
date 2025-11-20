@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "380216981007",
+    "project_id": "fir-af650",
+    "storage_bucket": "fir-af650.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:380216981007:android:1e2cbeee4b82527624557a",
+        "android_client_info": {
+          "package_name": "com.example.google_auth"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "380216981007-2vulvotukh95n23u0b25ipmtrrsm9j73.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.google_auth",
+            "certificate_hash": "f25272ce9b6753f03027949899967aed691ee9d7"
+          }
+        },
+        {
+          "client_id": "380216981007-po91p15sctksffk6q5d9f86fpeb75cuv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7OFLvXR4NuT86rqwok4xe2ovy5zpf7A4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "380216981007-po91p15sctksffk6q5d9f86fpeb75cuv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
